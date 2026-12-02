@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#6b1634">
+  <meta name="description" content="Belinda Cafe & Balon Park dijital menüsü">
+  <title>Belinda Cafe & Balon Park | Menü</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__shade"></div>
+    <div class="hero__content">
+      <span class="eyebrow">Cafe • Restoran • Eğlence</span>
+      <h1>BELINDA</h1>
+      <p class="hero__subtitle">Cafe & Balon Park</p>
+      <p class="hero__copy">Lezzet büyükler için, eğlence minikler için.</p>
+      <a class="hero__button" href="#menu">Menüyü İncele <span>↓</span></a>
+    </div>
+  </header>
+
+  <main id="menu">
+    <section class="welcome">
+      <span class="section-kicker">Dijital Menü</span>
+      <h2>Bugün ne istersiniz?</h2>
+      <p>Kategoriler arasında dokunarak hızlıca gezinebilirsiniz.</p>
+    </section>
+
+    <nav class="categories" aria-label="Menü kategorileri">
+      <button class="category active" data-target="yemek"><span>🍔</span>Yemek</button>
+      <button class="category" data-target="tatli"><span>🍰</span>Tatlı</button>
+      <button class="category" data-target="sicak"><span>☕</span>Sıcak</button>
+      <button class="category" data-target="soguk"><span>🥤</span>Soğuk</button>
+      <button class="category" data-target="nargile"><span>💨</span>Nargile</button>
+      <button class="category" data-target="restoran"><span>🍽️</span>Restoran</button>
+      <button class="category" data-target="balonpark"><span>🎈</span>Balon Park</button>
+    </nav>
+
+    <div id="menuSections" class="menu-sections" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <div class="footer-mark">B</div>
+    <strong>Belinda Cafe & Balon Park</strong>
+    <p>Keyifli vakitler dileriz.</p>
+    <small>Fiyatlarımız Türk Lirasıdır. Görseller sunum amaçlıdır.</small>
+  </footer>
+
+  <button class="to-top" aria-label="Yukarı çık">↑</button>
+  <script src="app.js"></script>
+</body>
+</html>
